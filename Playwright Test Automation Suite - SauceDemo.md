@@ -284,13 +284,4 @@ Playwright, JavaScript (Node.js), Page Object Model, HTML reports
 3. npx playwright test
 4. npx playwright show-report
 
-## Author
-Dimple Kanwar
-```
 
-## Pushing it to GitHub
-
-1. Create a new empty repository on github.com named `playwright-saucedemo`.
-2. In your project folder run `git init`, then `git add .`, then `git commit -m "Add Playwright test suite"`.
-3. Run `git branch -M main`, then `git remote add origin <your repository link>`, then `git push -u origin main`.
-4. Add a `.gitignore` file containing `node_modules`, `playwright-report`, and `test-results` before the first commit.
